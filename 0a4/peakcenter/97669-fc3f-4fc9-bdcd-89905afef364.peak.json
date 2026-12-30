@@ -1,0 +1,42 @@
+{
+    "Ax": {
+        "center_dac": 38.01056248496993,
+        "center_signal": 0.0001395912210652799,
+        "high_dac": 38.032151663326644,
+        "high_resolving_power": 3073.4264139950706,
+        "high_signal": 2.455862662565e-05,
+        "low_dac": 37.98897330661322,
+        "low_resolving_power": 1433.3132789117656,
+        "low_signal": 2.5284708206653e-05,
+        "points": "QhfLFLlBV1ZCF9A+uU066EIX1We5QTjMQhfakLlJTBNCF9+5uTRFlEIX5OK5PMduQhfqDLlM5e1CF+81uQr6qUIX9F43iVqpQhf5hzjXvTRCF/6wOONmQUIYA9o5BmWXQhgJAzkFG55CGA4sOQgmr0IYE1U5EWEtQhgYfjjwwclCGB2oOMbzGUIYItG3/xbXQhgn+rkll7tCGC0juUNZWUIYMk25QwacQhg3drlINglCGDyfuTd540IYQci5SyFRQhhG8blF+VdCGEwbuVEHPw==",
+        "resolution": 850.4739790153692
+    },
+    "H4": {
+        "center_dac": 38.010688737474936,
+        "center_signal": 0.06419360633177501,
+        "high_dac": 38.04174685370741,
+        "high_resolving_power": 1931.2871062270187,
+        "high_signal": 0.012181244069567332,
+        "low_dac": 37.97963062124247,
+        "low_resolving_power": 1857.1962257495245,
+        "low_signal": 0.012354168726253788,
+        "points": "QhfLFLizgu9CF9A+uKLIxEIX1We4eYqrQhfakLifGKBCF9+5twvKFkIX5OI6/f+FQhfqDDwdAPdCF+81PNTyN0IX9F49PjXUQhf5hz1yRsdCF/6wPYAePUIYA9o9gmt5QhgJAz2DOjdCGA4sPYNiPkIYE1U9g3GvQhgYfj2CaqxCGB2oPW+oBEIYItE9Lo/2Qhgn+jytfVlCGC0jO+GPoUIYMk07Dt+CQhg3djpNBVVCGDyfOXBT5EIYQcg4DNkPQhhG8bh5E2RCGEwbuIQNgw==",
+        "resolution": 524.5153111000274
+    },
+    "L4": {
+        "center_dac": 38.01157250501001,
+        "center_signal": 2.550681945444049e-05,
+        "high_dac": 38.03745426853707,
+        "high_resolving_power": 2063.3958121331416,
+        "high_signal": 4.900901666540825e-06,
+        "low_dac": 37.985690741482955,
+        "low_resolving_power": 1131.435295381437,
+        "low_signal": 4.9979677092183345e-06,
+        "points": "QhfLFDNOKI9CF9A+MwlwX0IX1WcAAAAAQhfakAAAAABCF9+5MwlwX0IX5OIyiXBfQhfqDDUrzHdCF+81Nke3SkIX9F43HunuQhf5hzejvuFCF/6wN8EBTkIYA9o3yqs0QhgJAzfTH95CGA4sN8sSSUIYE1U31YpYQhgYfjfOKI9CGB2oN66eBUIYItE3LBEvQhgn+jZijz1CGC0jNZQtJ0IYMk00vPqDQhg3djRfVptCGDyfM04oj0IYQcgzTiiPQhhG8TOJcF9CGEwbAAAAAA==",
+        "resolution": 602.1575771428803
+    },
+    "fmt": ">ff",
+    "interpolation": "cubic",
+    "reference_detector": "H4",
+    "reference_isotope": "Ar40"
+}
